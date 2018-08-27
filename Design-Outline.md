@@ -8,12 +8,10 @@ MusicML
 Note: This is a great data set to get the application working. After project is initially set up, I would like to gather more modern audio tracks. This will however require the work of gathering and cleaning the data, which may be out of the time-span. We will see... 
 
 # Frameworks
-* nose
-
-Nose lets us call `nosetests` in the terminal to run all tests. Python isn't the when it comes to packaging, nose allows us to keep a modern oop infrastructure and keep our tests separate from the source code.
+* py.test
 
 # Testing
-* [nose](https://nose.readthedocs.io/en/latest/) - [a helpful introduction to nose framework](http://pythontesting.net/framework/nose/nose-introduction/)
+* py.test
 
 # Project Outline
 ## Data Layer
