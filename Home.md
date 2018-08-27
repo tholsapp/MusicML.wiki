@@ -1,1 +1,7 @@
-Welcome to the MusicML wiki!
+# MusicML
+
+# Set up
+
+# Running Tests
+
+# Contributing
