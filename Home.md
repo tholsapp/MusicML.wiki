@@ -17,7 +17,8 @@ python setup.py install
 # Running Tests
 To run all tests.
 ```
-nosetests
+python -m pytest test
 ```
+This will run all tests in directory `test/`.
 
 # Contributing
