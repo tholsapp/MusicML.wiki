@@ -11,5 +11,13 @@ Note: This is a great data set to get the application working. After project is 
 # Frameworks
 
 # Project Outline
-
+## Data Layer
+```python
+AudioManager:
+- batch_get(f, sz)
+- batch_save(f, fdir)
+- get(f, fdir)
+- get_all(fdir)
+- save(f, fdir)
+```
 ***
