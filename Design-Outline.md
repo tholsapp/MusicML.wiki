@@ -7,10 +7,10 @@ MusicML
 
 Note: This is a great data set to get the application working. After project is initially set up, I would like to gather more modern audio tracks. This will however require the work of gathering and cleaning the data, which may be out of the time-span. We will see... 
 
-# Frameworks
-* py.test
+# Libraries
+* [librosa](https://github.com/librosa/librosa) - library for audio and music processing
 
-# Testing
+# Testing Framework
 * py.test
 
 # Project Outline
