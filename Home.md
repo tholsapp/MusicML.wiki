@@ -1,4 +1,5 @@
 # MusicML
+MusicML is a...
 
 # Set up
 Get project source from github.
