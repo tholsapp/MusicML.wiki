@@ -17,5 +17,5 @@ Closed Issues - https://github.com/tholsapp/MusicML/issues?q=is%3Aissue+is%3Aclo
 Sprint Board - https://github.com/tholsapp/MusicML/projects/1 (Note: I just discovered this feature, the sprint board will be filled out more for future sprints)
 
 # Next Sprint Goals
-The goal of the next sprint will be to implement some of the file that were included within this sprint. Time will also be allocated to braking up the project even more into sprints and getting the MusicMLSprintBoard with almost all of the tasks needed to complete this project.
+The goal of the next sprint will be to implement some of the file that were included within this sprint. Time will also be allocated to breaking up the project even more into sprints and getting the MusicMLSprintBoard with almost all of the tasks needed to complete this project.
 
