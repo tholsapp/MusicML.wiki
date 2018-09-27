@@ -2,11 +2,13 @@
  Troy Holsapple
 
 # Goal
-* Set up backend infrastructure
-* Set up testing environment
+* Split up file structure to include _music_ml_frontend_ and _music_ml_backend_
+* Implemented a basic Flask template to prove that I can have a web based application
+* Implemented classes to represent Audio files to abstract away file handling
+
 
 # What Was Achieved
-Backend infrastructure and testing has been completed. This week was dedicated to ensuring that we could get a infrastructure set up properly for future implementation of MusicML. The testing infrastructure was the most important part because python does not handle a project structure very well, i.e. python does not do well when you have the test file in a directory lower than the implementation.
+Set up a basic flask application to prove that a web based display of the project will be a viable option. While setting up the flask application I split the file structure to include a _music_ml_frontend_ and _music_ml_backend_ directory. Using this approach we can also avoid name collisions in case the frontend and backend share common file or class names. Removed dummy testing with Tests for custom exceptions. Implemented _Audio_ class to abstract away file handling. This way we only deal with our custom class, and we can ensure a Audio class is initialized if and only if the source file path given is a valid path, otherwise the class is not initialized.
 
 # Supporting Documents
 
@@ -14,8 +16,5 @@ Git Repository - https://github.com/tholsapp/MusicML
 
 Closed Issues - https://github.com/tholsapp/MusicML/issues?q=is%3Aissue+is%3Aclosed
 
-Sprint Board - https://github.com/tholsapp/MusicML/projects/1 (Note: I just discovered this feature, the sprint board will be filled out more for future sprints)
-
-# Next Sprint Goals
-The goal of the next sprint will be to implement some of the file that were included within this sprint. Time will also be allocated to breaking up the project even more into sprints and getting the MusicMLSprintBoard with almost all of the tasks needed to complete this project.
+Sprint Board - https://github.com/tholsapp/MusicML/projects/1
 
