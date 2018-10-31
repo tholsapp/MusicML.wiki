@@ -20,8 +20,10 @@ pip install -r requirements.txt
 ```
 
 NOTE: You may need to install portaudio manually before installing dependencies. Required for pyAudio
+NOTE: You may need to install sox manually before install depencies.
 ```
 brew install portaudio
+brew install sox
 ```
 
 Install dependencies.
