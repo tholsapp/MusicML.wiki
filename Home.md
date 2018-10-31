@@ -10,6 +10,16 @@ Create a virtual environment.
 ```
 virtualenv -p python3 venv
 ```
+Activate virtual environment
+```
+source venv/bin/activate
+```
+
+NOTE: You may need to install portaudio manually before installing dependencies. Required for pyAudio
+```
+brew install portaudio
+```
+
 Install dependencies.
 ```
 python setup.py install
