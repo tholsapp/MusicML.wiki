@@ -14,6 +14,10 @@ Activate virtual environment
 ```
 source venv/bin/activate
 ```
+and
+```
+pip install -r requirements.txt
+```
 
 NOTE: You may need to install portaudio manually before installing dependencies. Required for pyAudio
 ```
