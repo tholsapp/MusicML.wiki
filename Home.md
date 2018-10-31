@@ -1,7 +1,7 @@
 # MusicML
 MusicML is a...
 
-# Set up
+# Preliminary Setup
 Get project source from github.
 ```
 git clone https://github.com/tholsapp/MusicML
