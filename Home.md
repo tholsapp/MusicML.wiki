@@ -26,9 +26,16 @@ brew install portaudio
 brew install sox
 ```
 
-Install dependencies.
+#Install dependencies.
 ```
-python setup.py install
+#python setup.py install
+```
+
+Config Changes
+
+Update `ROOT_SRC` with current working directory
+```
+ROOT_SRC = "[path to project directory]"
 ```
 
 # Running Tests
